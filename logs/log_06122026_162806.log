@@ -1,0 +1,10 @@
+2026-12-06 16:28:07,762 INFO Talento Tech Inicializando la prueba del carrito 
+2026-12-06 16:28:07,763 INFO Talento Tech Ingresando a la pagina web de prueba 
+2026-12-06 16:28:08,211 INFO Talento Tech Iniciando sesion con credenciales validas 
+2026-12-06 16:28:08,631 INFO Talento Tech Sesion iniciada correctamente 
+2026-12-06 16:28:08,631 ERROR Talento Tech Error durante la prueba del carrito 
+Traceback (most recent call last):
+  File "C:\Users\gpval\OneDrive\Escritorio\Proyecto Final Automation QA\tests\test_cart.py", line 26, in test_cart
+    logger("Ingresando a la pagina de inventario")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Logger' object is not callable
