@@ -6,5 +6,13 @@
     {
         "nombre":"Sauce Labs Bike Light",
         "precio":9.99
+    },
+    {
+        "nombre":"Sauce Labs Bolt T-Shirt",
+        "precio":15.99
+    },
+    {
+        "nombre":"Sauce Labs Fleece Jacket",
+        "precio":49.99
     }
 ]
